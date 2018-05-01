@@ -21,7 +21,7 @@ keep_balance = 0
 #-------------------------------
 # Core Settings for GnomeAlerts
 #-------------------------------
-# These are the most important settings to setting up you bit for GnomeAlerts.
+# These are the most important settings to setting up your bot for GnomeAlerts.
 
 DEFAULT_trading_enabled = true
 
