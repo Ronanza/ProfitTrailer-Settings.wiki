@@ -30,8 +30,8 @@ DEFAULT_sell_only_mode_enabled = true
 
 DEFAULT_DCA_enabled = false
 # Disabling DCA is also important. Using GnomeAlerts the DCA will be handled
-# by additional alerts generated in TradingView. Also all coins will remain 
-# in the Pairs tab. This way you‘ll be able to modify/maintain all SELL strategies
+# by additional alerts generated in TradingView. Also all coins will remain in
+# the Pairs tab. This way you‘ll be able to modify/maintain all SELL strategies
 # in the PAIRS file only.
 
 DEFAULT_min_buy_volume = 99999
