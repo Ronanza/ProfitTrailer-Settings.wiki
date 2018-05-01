@@ -34,7 +34,7 @@ DEFAULT_DCA_enabled = true
 # ignoring SOM (set DEFAULT_DCA_ignore_sell_only_mode = false in DCA)
 #
 # If you’ll prefer all your coins to appear in the Pairs tab only, you may 
-# also set DEFAULT DCA_enabled = false. This way you‘ll be able to modify/maintain all
+# also set DEFAULT DCA_enabled = false. This way you‘ll be able to adjust all
 # SELL strategies in the PAIRS file only and can ignore DCA settings entirely. 
 # 
 # The bot will calculate the average price whether you’re using DCA or not.
@@ -279,7 +279,9 @@ DEFAULT_DCA_pending_order_wait_time = 0
 
 * INDICATORS
 #+BEGIN_EXAMPLE
-BB_std = 2
+# Unless you know exactly what you’re doing, leave these setting as they are.
+
+BB_std = 2o
 BB_candle_period = 300
 BB_length = 20
 
