@@ -1,4 +1,4 @@
-Thanks to the entire CryptoGnome team for making the usage of crypto trading bots so much easier.
+Thanks to the entire [[https://github.com/CryptoGnome][CryptoGnome]] team for making the usage of crypto trading bots so much easier for new users.
 
 Please note: AFTER starting up ProfitTrailer v2.0 for the FIRST TIME, editing the local config files on your computer (or VPS) won’t have an effect any longer. Copy and paste these settings to PAIRS, DCA and INDICATORS using the Config menu in your ProfitTrailer GUI.
 
