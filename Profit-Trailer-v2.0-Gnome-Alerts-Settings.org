@@ -1,4 +1,7 @@
 * PAIRS
+
+Copy and paste these settings to
+
 #+BEGIN_EXAMPLE
 #-------------------------------
 #Based on CryptoGnome v2.0 Settings - modified by Ronanza
@@ -18,6 +21,9 @@ keep_balance = 0
 #-------------------------------
 #Core Settings for GnomeAlerts
 #-------------------------------
+
+DEFAULT_trading_enabled = true
+
 DEFAULT_sell_only_mode_enabled = true
 #This setting is KEY! You‘ll want to disable the bot to buy on its own.
 
@@ -29,12 +35,11 @@ DEFAULT_DCA_enabled = false
 
 DEFAULT_min_buy_volume = 99999
 #Since we‘re running in sell_only_mode there is no need to populate
-#the Possible Buys tab. This will bring town possible buys to 0.
+#the Possible Buys tab. This will effectively reduce possible buys to 0.
 
 #-------------------------------
 #Other Options
 #-------------------------------
-DEFAULT_trading_enabled = true
 DEFAULT_buy_max_change_percentage = 8
 #DEFAULT_buy_min_change_percentage = -10
 
@@ -59,7 +64,7 @@ DEFAULT_min_orderbook_volume_percentage = 100
 #This configures ProfitTrailer to use GAIN percentage and RSI
 #as selling conditions. Both conditions DEFAULT_A and DEFAULT_B will need 
 #to be fulfilled in order for the bot to trigger selling or trailing.
-#You may add additional indicators to your SELL strategy.
+#You may add additional indicators to adapt your SELL strategy.
 
 DEFAULT_A_sell_strategy = GAIN
 DEFAULT_A_sell_value = 1
@@ -71,7 +76,7 @@ DEFAULT_B_sell_strategy = RSI
 DEFAULT_B_sell_value = 40
 
 DEFAULT_trailing_profit = 0.16
-#As soon as all sell conditions are met, ProfitTrailer will start trailing.
+#As soon as ALL sell conditions are met, ProfitTrailer will start trailing.
 #If you‘ll want your bot to try to sell immediately once the profit level
 #specified in sell_value above is reached, you may set this to 0
 
@@ -83,10 +88,10 @@ DEFAULT_panic_sell_enabled = false
 DEFAULT_rebuy_timeout = 2
 
 #-------------------------------
-#v2.0 Multiple Buy Strategies
+#v2.0 Multiple BUY Strategies
 #-------------------------------
 #Buying coins will be handled by GnomeAlerts.
-#Thus the settings for Buy Strategies can remain unchanged,
+#Thus the settings for BUX Strategies can remain unchanged,
 #because they won’t have any effect.
 
 DEFAULT_A_buy_strategy = LOWBBBB_std = 2
