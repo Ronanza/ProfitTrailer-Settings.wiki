@@ -3,14 +3,17 @@
 #-------------------------------
 #Based on CryptoGnome v2.0 Settings - modified by Ronanza
 #-------------------------------
+
 start_balance = 0
 #Change start_balance to the initial value of coins you start out with
 
 market = BTC
 enabled_pairs = ALL
 hidden_pairs = ALL
+
 keep_balance = 0
-#keep_balance can be 0 because when using GnomeAlerts the bot will not buy coins only sell them.
+#keep_balance can be 0 because when using GnomeAlerts the bot will not
+#buy coins, only sell them.
 
 #-------------------------------
 #Options
@@ -19,14 +22,21 @@ DEFAULT_buy_max_change_percentage = 8
 #DEFAULT_buy_min_change_percentage = -10
 
 DEFAULT_trading_enabled = true
+
 max_trading_pairs = 1000
-#The number of trading_pairs will be determined by GnomeAlerts. So you can set this number very high. It won‘t have a effect.
+#The number of trading_pairs will be determined by GnomeAlerts. 
+#So you can set this number very high. It won‘t have any effect.
+
 pair_min_listed_days = 14
 DEFAULT_DCA_enabled = false
 
 DEFAULT_initial_cost = 0.0015
 DEFAULT_initial_cost_percentage = 0
+#Again, since the bot won‘t do the buyin. Setting initial_cost is not relevant.
+
 DEFAULT_min_buy_volume = 99999
+
+
 DEFAULT_min_buy_price = 0
 DEFAULT_max_buy_spread = 1
 DEFAULT_min_orderbook_volume_percentage = 100
@@ -34,7 +44,32 @@ DEFAULT_min_orderbook_volume_percentage = 100
 #-------------------------------
 #v2.0 Multiple Buy Strategies
 #-------------------------------
-DEFAULT_A_buy_strategy = LOWBB
+#Buying coins will be handled by GnomeAlerts.
+#These setting can remain unchanged, because they won’t have any effect.
+
+DEFAULT_A_buy_strategy = LOWBBBB_std = 2
+BB_candle_period = 300
+BB_length = 20
+
+SMA_cross_candles = 2
+SMA_candle_period = 300
+SMA_fast_length = 12
+SMA_slow_length = 24
+
+EMA_cross_candles = 3
+EMA_candle_period = 300
+EMA_fast_length = 3
+EMA_slow_length = 24
+
+RSI_candle_period = 300
+RSI_length = 14
+
+STOCH_length = 14
+
+MACD_candle_period = 300
+MACD_fast_length = 12
+MACD_slow_length = 26
+MACD_signal = 9
 DEFAULT_A_buy_value = 5
 DEFAULT_A_buy_value_limit = -2.5
 
@@ -48,8 +83,8 @@ DEFAULT_trailing_buy = 0
 #v2.0 Multiple SELL Strategies
 #---------------------------
 DEFAULT_A_sell_strategy = GAIN
-DEFAULT_A_sell_value = 3
-
+DEFAULT_A_sell_value = 1
+#The sell_value is the percentage of profit which will trigger trailing.
 DEFAULT_B_sell_strategy = RSI
 DEFAULT_B_sell_value = 40
 
@@ -63,7 +98,6 @@ BNB_trading_enabled = false
 #---------------------------
 #Panic Buttons
 #---------------------------
-#PPT_panic_sell_enabled = true
 
 DEFAULT_panic_sell_enabled = false
 DEFAULT_sell_only_mode_enabled = true
@@ -81,7 +115,8 @@ price_drop_recover_trigger = 0
 #---------------------------
 #BTC BLACKLIST
 #---------------------------
-TRX_trading_enabled = false
+#Blacklisting coin pairs is not required when using GnomeAlerts.
+
 #+END_EXAMPLE
 
 * DCA
