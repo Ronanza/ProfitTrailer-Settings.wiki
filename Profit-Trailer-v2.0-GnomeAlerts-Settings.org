@@ -62,8 +62,8 @@ DEFAULT_min_orderbook_volume_percentage = 100
 #---------------------------
 #v2.0 Multiple SELL Strategies
 #---------------------------
-#This configures ProfitTrailer to use GAIN percentage and RSI
-#as selling conditions. Both conditions DEFAULT_A and DEFAULT_B will need 
+#The setting below configure ProfitTrailer to use GAIN percentage and RSI
+#as selling conditions. BOTH conditions DEFAULT_A and DEFAULT_B will need 
 #to be fulfilled in order for the bot to trigger selling or trailing.
 #You may add additional indicators to adapt your SELL strategy.
 
