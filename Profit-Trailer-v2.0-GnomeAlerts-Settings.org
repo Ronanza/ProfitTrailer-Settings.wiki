@@ -80,7 +80,7 @@ DEFAULT_B_sell_value = 40
 DEFAULT_trailing_profit = 0.16
 # As soon as ALL sell conditions are met, ProfitTrailer will start trailing.
 # If you‘ll want your bot to try to sell immediately once the profit level
-# specified in sell_value above is reached, you may set this to 0
+# specified in sell_value above is reached, you may set this to 0.
 
 #---------------------------
 # Panic Buttons
