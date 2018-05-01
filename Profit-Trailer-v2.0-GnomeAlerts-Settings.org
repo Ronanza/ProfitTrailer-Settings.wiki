@@ -15,7 +15,7 @@ market = BTC
 enabled_pairs = ALL
 
 keep_balance = 0
-# keep_balance can be 0 because when using GnomeAlerts the bot will not
+# The keep_balance can be 0 because when using GnomeAlerts the bot will not
 # buy coins, only sell them.
 
 #-------------------------------
