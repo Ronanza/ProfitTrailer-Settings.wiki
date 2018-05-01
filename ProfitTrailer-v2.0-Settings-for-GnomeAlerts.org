@@ -28,11 +28,15 @@ DEFAULT_trading_enabled = true
 DEFAULT_sell_only_mode_enabled = true
 # This setting is KEY! You‘ll want to disable the bot to buy on its own.
 
-DEFAULT_DCA_enabled = false
-# Disabling DCA is also important. Using GnomeAlerts the DCA will be handled
-# by additional alerts generated in TradingView. Also all coins will remain in
-# the Pairs tab. This way you‘ll be able to modify/maintain all SELL strategies
-# in the PAIRS file only.
+DEFAULT_DCA_enabled = true
+# Disabling DCA entirely is not necessary because the bot us running in
+# sell_only_mode (SOM) anyway. You just have to be make sure that DCA is not
+# ignoring SOM (set DEFAULT_DCA_ignore_sell_only_mode = false in DCA)
+#
+# If you’ll prefer all your coins to appear in the Pairs tab only, you may 
+# also set DEFAULT DCA_enabled = true. This way you‘ll be able to modify/maintain all
+# SELL strategies in the PAIRS file only and can ignore DCA settings entirely. 
+# However you 
 
 DEFAULT_min_buy_volume = 99999
 # Since we‘re running in sell_only_mode there is no need to populate the
