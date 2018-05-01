@@ -1,23 +1,26 @@
 * PAIRS
 #+BEGIN_EXAMPLE
 #-------------------------------
-#CryptoGnome v2.0 Settings
+#Based on CryptoGnome v2.0 Settings - modified by Ronanza
 #-------------------------------
-start_balance = 1
+start_balance = 0
+#Change start_balance to the initial value of coins you start out with
 
 market = BTC
 enabled_pairs = ALL
 hidden_pairs = ALL
 keep_balance = 0
+#keep_balance can be 0 because when using GnomeAlerts the bot will not buy coins only sell them.
 
 #-------------------------------
-#Options (:P)
+#Options
 #-------------------------------
 DEFAULT_buy_max_change_percentage = 8
 #DEFAULT_buy_min_change_percentage = -10
 
 DEFAULT_trading_enabled = true
-max_trading_pairs = 20
+max_trading_pairs = 1000
+#The number of trading_pairs will be determined by GnomeAlerts. So you can set this number very high. It won‘t have a effect.
 pair_min_listed_days = 14
 DEFAULT_DCA_enabled = false
 
