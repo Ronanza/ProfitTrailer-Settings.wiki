@@ -1,5 +1,5 @@
 
-Please note: After starting up ProfitTrailer v2.0 for the first time, editing the local config files on your machine won’t have any effect. Copy and paste these settings to PAIRS, DCA and INDICATORS using the Config menu in your ProfitTrailer GUI.
+Please note: After starting up ProfitTrailer v2.0 for the first time, editing the local config files on your computer (or VPS) won’t have any effect. Copy and paste these settings to PAIRS, DCA and INDICATORS using the Config menu in your ProfitTrailer GUI.
 
 * PAIRS
 
