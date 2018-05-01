@@ -5,7 +5,7 @@
 #-------------------------------
 
 start_balance = 0
-#Change start_balance to the initial value of coins you start out with
+#Change start_balance to the initial value of coins you start out with.
 
 market = BTC
 enabled_pairs = ALL
@@ -16,36 +16,78 @@ keep_balance = 0
 #buy coins, only sell them.
 
 #-------------------------------
-#Options
+#Core Settings for GnomeAlerts
 #-------------------------------
+DEFAULT_sell_only_mode_enabled = true
+#This setting is KEY! You‘ll want to disable the bot to buy on its own.
+
+DEFAULT_DCA_enabled = false
+#Disabling DCA is also important. Using GnomeAlerts the DCA will be handled
+#by additional alerts generated in TradingView. Also all coins will remain 
+#in the Pairs tab. This way you‘ll be able to modify all SELL strategies
+#in the PAIRS file only.
+
+DEFAULT_min_buy_volume = 99999
+#Since we‘re running in sell_only_mode there is no need to populate
+#the Possible Buys tab. This will bring town possible buys to 0.
+
+#-------------------------------
+#Other Options
+#-------------------------------
+DEFAULT_trading_enabled = true
 DEFAULT_buy_max_change_percentage = 8
 #DEFAULT_buy_min_change_percentage = -10
 
-DEFAULT_trading_enabled = true
-
 max_trading_pairs = 1000
-#The number of trading_pairs will be determined by the number of alert you‘ll configure in TradingView.
-#So you can set this number very high. It won‘t have any effect.
+#The number of trading_pairs will be determined by the number of alerts
+#you‘ll configure in TradingView. So you can set this number very high. 
+#It won‘t have any effect.
 
 pair_min_listed_days = 14
-DEFAULT_DCA_enabled = false
 
 DEFAULT_initial_cost = 0.0015
 DEFAULT_initial_cost_percentage = 0
-#Again, since the bot won‘t do the buyin. Setting initial_cost is not relevant.
-
-DEFAULT_min_buy_volume = 99999
-
+#Again, since the bot won‘t do the buying. Setting initial_cost is not relevant.
 
 DEFAULT_min_buy_price = 0
 DEFAULT_max_buy_spread = 1
 DEFAULT_min_orderbook_volume_percentage = 100
 
+#---------------------------
+#v2.0 Multiple SELL Strategies
+#---------------------------
+#This configures ProfitTrailer to use GAIN percentage and RSI
+#as selling conditions. Both conditions DEFAULT_A and DEFAULT_B will need 
+#to be fulfilled in order for the bot to trigger selling or trailing.
+#You may add additional indicators to your SELL strategy.
+
+DEFAULT_A_sell_strategy = GAIN
+DEFAULT_A_sell_value = 1
+#The sell_value is the percentage of profit which will trigger
+#the bot to sell or go into trailing. You can play around with
+#this a little bit in order to adapt to your trading style.
+
+DEFAULT_B_sell_strategy = RSI
+DEFAULT_B_sell_value = 40
+
+DEFAULT_trailing_profit = 0.16
+#As soon as all sell conditions are met, ProfitTrailer will start trailing.
+#If you‘ll want your bot to try to sell immediately once the profit level
+#specified in sell_value above is reached, you may set this to 0
+
+#---------------------------
+#Panic Buttons
+#---------------------------
+
+DEFAULT_panic_sell_enabled = false
+DEFAULT_rebuy_timeout = 2
+
 #-------------------------------
 #v2.0 Multiple Buy Strategies
 #-------------------------------
 #Buying coins will be handled by GnomeAlerts.
-#These setting can remain unchanged, because they won’t have any effect.
+#Thus the settings for Buy Strategies can remain unchanged,
+#because they won’t have any effect.
 
 DEFAULT_A_buy_strategy = LOWBBBB_std = 2
 BB_candle_period = 300
@@ -79,29 +121,10 @@ DEFAULT_B_buy_value_limit = 0
 
 DEFAULT_trailing_buy = 0
 
-
-#v2.0 Multiple SELL Strategies
-#---------------------------
-DEFAULT_A_sell_strategy = GAIN
-DEFAULT_A_sell_value = 1
-#The sell_value is the percentage of profit which will trigger trailing.
-DEFAULT_B_sell_strategy = RSI
-DEFAULT_B_sell_value = 40
-
-DEFAULT_trailing_profit = 0.16
-
 #---------------------------
 #Hidden Pairs
 #---------------------------
 BNB_trading_enabled = false
-
-#---------------------------
-#Panic Buttons
-#---------------------------
-
-DEFAULT_panic_sell_enabled = false
-DEFAULT_sell_only_mode_enabled = true
-DEFAULT_rebuy_timeout = 2
 
 #---------------------------
 #Triggers
