@@ -18,12 +18,12 @@ keep_balance = 0
 # The keep_balance can be 0 because when using GnomeAlerts the bot will not
 # buy coins, only sell them.
 
+DEFAULT_trading_enabled = true
+
 #-------------------------------
 # Core Settings for GnomeAlerts
 #-------------------------------
-# These are the most important settings for setting up your bot for GnomeAlerts.
-
-DEFAULT_trading_enabled = true
+# The most important settings for setting up your bot with GnomeAlerts.
 
 DEFAULT_sell_only_mode_enabled = true
 # This setting is KEY! You‘ll want to disable the bot to buy on its own.
@@ -45,6 +45,7 @@ DEFAULT_DCA_enabled = true
 DEFAULT_min_buy_volume = 99999
 # Since we‘re running in sell_only_mode there is no need to populate the
 # Possible Buys tab. This will effectively reduce possible buys to 0.
+# Pure cosmetics ;)
 
 #-------------------------------
 # Other Options
@@ -54,8 +55,8 @@ DEFAULT_buy_max_change_percentage = 8
 #DEFAULT_buy_min_change_percentage = -10
 
 max_trading_pairs = 1000
-# The number of trading_pairs will be determined by the number of alerts
-# you‘ll configure in TradingView. So you can set this number very high. 
+# The number of trading_pairs will effectively be determined by the number
+# of alerts you‘ve configured in TradingView. So you can set this number very high. 
 # It won‘t have any effect.
 
 pair_min_listed_days = 14
