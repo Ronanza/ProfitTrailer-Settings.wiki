@@ -24,7 +24,7 @@ DEFAULT_buy_max_change_percentage = 8
 DEFAULT_trading_enabled = true
 
 max_trading_pairs = 1000
-#The number of trading_pairs will be determined by GnomeAlerts. 
+#The number of trading_pairs will be determined by the number of alert you‘ll configure in TradingView.
 #So you can set this number very high. It won‘t have any effect.
 
 pair_min_listed_days = 14
