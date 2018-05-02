@@ -110,7 +110,8 @@ DEFAULT_rebuy_timeout = 2
 # Thus the settings for BUY Strategies can remain unchanged,
 # because they won’t have any effect.
 
-DEFAULT_A_buy_strategy = LOWBBBB_std = 2
+DEFAULT_A_buy_strategy = LOWBB
+BB_std = 2
 BB_candle_period = 300
 BB_length = 20
 
