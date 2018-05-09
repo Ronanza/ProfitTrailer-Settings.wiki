@@ -144,10 +144,11 @@ DEFAULT_B_buy_value_limit = 0
 DEFAULT_trailing_buy = 0
 
 #---------------------------
-# Hidden Pairs
+# Disabled Pairs
 #---------------------------
 
 BNB_trading_enabled = false
+# If you‘re on Binance and paying your fees with BNB (which you should!), trading BNB must be disabled in order to keep the bot from selling it. This will put BNB in WATCHMODE under Pairs. You may also hide it entirely from the interface by setting hidden_pairs = BNB. But you should consider that monitoring it might be a good idea, to avoid your BNB stash running dry.
 
 #---------------------------
 # Market Triggers
